@@ -1,5 +1,3 @@
-// SafeStride - Algorithm C (OSOYOO V2.1 / Arduino UNO, HC-SR04)
-// Open Serial Monitor (9600), send 'g' to run one trial.
 #include <Servo.h>
 const uint8_t ENA=3, IN1=12, IN2=11, IN3=7, IN4=8, ENB=6, SERVO_PIN=9, TRIG=10, ECHO=2, BATT=A0;
 const int   PWM_RUN = 250;
